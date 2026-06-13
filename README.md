@@ -60,8 +60,8 @@ Todo List на основі класів JavaScript:
 Запуск:
 
 Відкрити файл `index.html` через **Live Server** у Visual Studio Code. 
-              або знайти `index.html` у папці проукту і запустити подвійним кліком
-              
+              або знайти `index.html` у папці проекту і запустити подвійним кліком
+
 ## Технології
 
 * JavaScript (ES6)
