@@ -1,3 +1,10 @@
+
+
+
+https://github.com/user-attachments/assets/9b9f684c-49bf-4004-9d55-37cd8b70c5c5
+
+
+
 # Modul Work
 
 Модульна контрольна робота з JavaScript.
